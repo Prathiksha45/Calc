@@ -26,7 +26,74 @@ Publish the website in Localhost.
 
 ## PROGRAM :
 index.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+</head>
+<body>
 
+<h2>Simple Calculator</h2>
+
+<table border="1">
+    <tr>
+        <td colspan="4">
+            <input type="text" id="display">
+        </td>
+    </tr>
+
+    <tr>
+        <td><button onclick="add('7')">7</button></td>
+        <td><button onclick="add('8')">8</button></td>
+        <td><button onclick="add('9')">9</button></td>
+        <td><button onclick="add('/')">/</button></td>
+    </tr>
+
+    <tr>
+        <td><button onclick="add('4')">4</button></td>
+        <td><button onclick="add('5')">5</button></td>
+        <td><button onclick="add('6')">6</button></td>
+        <td><button onclick="add('*')">*</button></td>
+    </tr>
+
+    <tr>
+        <td><button onclick="add('1')">1</button></td>
+        <td><button onclick="add('2')">2</button></td>
+        <td><button onclick="add('3')">3</button></td>
+        <td><button onclick="add('-')">-</button></td>
+    </tr>
+
+    <tr>
+        <td><button onclick="add('0')">0</button></td>
+        <td><button onclick="add('.')">.</button></td>
+        <td><button onclick="calculate()">=</button></td>
+        <td><button onclick="add('+')">+</button></td>
+    </tr>
+
+    <tr>
+        <td colspan="4">
+            <button onclick="clearDisplay()">Clear</button>
+        </td>
+    </tr>
+</table>
+
+<script>
+    function add(value) {
+        document.getElementById("display").value += value;
+    }
+
+    function calculate() {
+        let exp = document.getElementById("display").value;
+        document.getElementById("display").value = eval(exp);
+    }
+
+    function clearDisplay() {
+        document.getElementById("display").value = "";
+    }
+</script>
+
+</body>
+</html>
 
 style.css
 
@@ -288,6 +355,8 @@ document.addEventListener("keydown", function(event) {
 });
 
 ## OUTPUT:
+<img width="526" height="681" alt="Screenshot 2026-12-13 201429" src="https://github.com/user-attachments/assets/2befc3df-4a73-4543-bdff-596c6a36d5e8" />
+<img width="491" height="588" alt="Screenshot 2026-12-13 201454" src="https://github.com/user-attachments/assets/6ec3b405-c401-472a-a7d4-008cbb51c28d" />
 
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
